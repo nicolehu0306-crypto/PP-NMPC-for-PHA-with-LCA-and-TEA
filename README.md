@@ -5,3 +5,4 @@ DF.py is the Python code to fit the kinetics model with experimental data. Chang
 
 PP-NMPC.py is the code for the control of the nominal kinetics model.
 
+rate_analysis.py is the work of Section Origin of the Gain in PHA Content in the paper.
