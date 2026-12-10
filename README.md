@@ -5,4 +5,6 @@ DF.py is the Python code to fit the kinetics model with experimental data. Chang
 
 PP-NMPC.py is the code for the control of the nominal kinetics model.
 
-rate_analysis.py is the work of Section Origin of the Gain in PHA Content in the paper. Before running, please download model.py and nmpc.py into the same folder from https://github.com/jhumasadhukhan/PP-NMPC-PHA-fed-batch 
+rate_analysis.py is the work of the Section Origin of the Gain in PHA Content in the paper. Before running, please download model.py and nmpc.py into the same folder from https://github.com/jhumasadhukhan/PP-NMPC-PHA-fed-batch.
+
+monte_carlo_kinetic_parameters.py is the work of the Section Random Perturbation of the Kinetic Parameters in the paper. Before running, please download model.py and nmpc.py into the same folder from https://github.com/jhumasadhukhan/PP-NMPC-PHA-fed-batch.
